@@ -21,6 +21,12 @@ export function ReadmeMarkdown({ document }: { document: ReadmeDocument }) {
     <ReactMarkdown skipHtml remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeSanitize]}
       urlTransform={(url, key) => key === "href" ? safeReadmeHref(url, document) ?? "" : ""}
       components={{
+        h1: ({ children }) => <h3>{children}</h3>,
+        h2: ({ children }) => <h4>{children}</h4>,
+        h3: ({ children }) => <h5>{children}</h5>,
+        h4: ({ children }) => <h6>{children}</h6>,
+        h5: ({ children }) => <h6>{children}</h6>,
+        h6: ({ children }) => <h6>{children}</h6>,
         a: ({ href, children }) => href
           ? <a href={href} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" className="underline underline-offset-4 focus-visible:outline focus-visible:outline-2">{children}</a>
           : <span>{children}</span>,
@@ -76,7 +82,7 @@ export default function ReadmeViewer({ repo, defaultBranch }: { repo: string; de
         {sourceLink && (
           <a href={sourceLink} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer"
              className="text-sm underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4">
-            Open official GitHub source ↗
+            Open official GitHub source →
           </a>
         )}
       </div>
@@ -101,7 +107,7 @@ export default function ReadmeViewer({ repo, defaultBranch }: { repo: string; de
             [&_h1]:mb-4 [&_h1]:mt-8 [&_h1]:font-serif [&_h1]:text-3xl
             [&_h2]:mb-3 [&_h2]:mt-7 [&_h2]:font-serif [&_h2]:text-2xl
             [&_h3]:mb-2 [&_h3]:mt-6 [&_h3]:font-serif [&_h3]:text-xl
-            [&_h4]:my-4 [&_h4]:font-semibold [&_p]:my-4
+            [&_h4]:my-4 [&_h4]:font-semibold [&_h5]:my-3 [&_h5]:font-medium [&_h6]:my-3 [&_h6]:font-medium [&_p]:my-4
             [&_ul]:my-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:my-4 [&_ol]:list-decimal [&_ol]:pl-6
             [&_blockquote]:my-5 [&_blockquote]:border-l-2 [&_blockquote]:border-current/30 [&_blockquote]:pl-4
             [&_pre]:my-4 [&_pre]:max-w-full [&_pre]:overflow-x-auto [&_pre]:whitespace-pre-wrap [&_pre]:rounded-sm [&_pre]:bg-current/5 [&_pre]:p-4

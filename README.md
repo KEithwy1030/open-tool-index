@@ -110,4 +110,6 @@ Read [llms.txt](llms.txt), then filter [catalog.json](catalog.json). Listings ar
 
 [Editorial policy](docs/editorial-policy.html) · [Privacy](docs/privacy.html) · [Security](SECURITY.md) · [Terms](docs/terms.html) · [Accessibility](docs/accessibility.html) · [Release workflow](docs/release.md).
 
+**Web application and QA:** [Next.js web app](docs/web-app.md) · [Release verdict](docs/qa-summary.md) · [UI/UX rulebook](docs/qa-ui-ux.md) · [SEO/AEO/GEO](docs/qa-seo-aeo-geo.md) · [Security](docs/qa-security.md).
+
 Catalog text and metadata: [CC0-1.0](DATA-LICENSE.md). Generator code: [MIT](LICENSE). Linked projects retain their own licenses. Not affiliated with the canonical Awesome project.

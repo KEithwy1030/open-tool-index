@@ -53,10 +53,11 @@ class TestCatalog(unittest.TestCase):
                 self.assertIn(link[1:],parser.ids)
 
     def test_disallowed_urls(self):
-        for value in ["http://example.com","https://127.0.0.1","https://10.0.0.1","https://foo.internal","https://example.com@evil.com","https://example.com/#fragment","https://example.com/hello world","javascript:alert(1)"]:
+        for value in ["http://example.com","https://127.0.0.1","https://10.0.0.1","https://foo.internal","https://example.com@evil.com","https://example.com/#fragment","https://example.com/#","https://@example.com/","https://example.com/hello world","javascript:alert(1)","https://127.1","https://0x7f.1","https://0177.0.0.1","https://10.0.1","https://localhost.localdomain.","https://anything.internal.","https://%31%32%37.1","https://foo。localhost","https://example.com/\x7f","https://example.com/\u202e","https://example.com/?utm_source=bad","https://example.com/?%66bclid=bad"]:
             with self.subTest(value=value),self.assertRaises((AssertionError,ValueError)):
                 build.safe_url(value)
         self.assertEqual(build.safe_url("https://example.com/"),build.safe_url("https://example.com"))
+        self.assertEqual(build.safe_url("https://xn--bcher-kva.example.org/path?lang=en")[1],"xn--bcher-kva.example.org")
 
     def test_duplicate_and_invalid_record(self):
         sample=dict(self.entries[0])
@@ -70,9 +71,18 @@ class TestCatalog(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,"duplicate URL"):
                     build.load_entries()
                 duplicate.unlink()
-                for change in [{"category":"unknown"},{"summary":"<script>alert(1)</script>"},{"checked":"2099-01-01"},{"interfaces":["unknown"]}]:
+                for change in [{"category":"unknown"},{"summary":"<script>alert(1)</script>"},{"checked":"2099-01-01"},{"interfaces":["unknown"]},{"summary":"Bidirectional \u202e deception"}]:
                     original.write_text(json.dumps({**sample,**change}))
                     with self.subTest(change=change),self.assertRaises(ValueError):
                         build.load_entries()
+                original.write_text(json.dumps(sample))
+                linked=base/"entries"/"linked.json"
+                linked.symlink_to(original)
+                with self.assertRaisesRegex(ValueError,"small regular file"):
+                    build.load_entries()
+                linked.unlink()
+                original.write_bytes(b" "*(32*1024+1))
+                with self.assertRaisesRegex(ValueError,"small regular file"):
+                    build.load_entries()
 
 if __name__=="__main__":unittest.main()

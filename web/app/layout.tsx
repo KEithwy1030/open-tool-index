@@ -11,6 +11,7 @@ export const metadata:Metadata = {
   title:{default:'Open Tool Index — The open directory for software and agents',template:'%s | Open Tool Index'},
   description:'Discover developer tools, AI agents, open-source software, MCP servers, APIs, SaaS and indie products in a community-maintained directory.',
   applicationName:'Open Tool Index',
+  robots:{index:true,follow:true},
   alternates:{canonical:SITE_URL+'/',types:{'application/json':assetHref('/catalog.json'),'text/plain':assetHref('/llms.txt')}},
   openGraph:{type:'website',siteName:'Open Tool Index',locale:'en_US'}
 };

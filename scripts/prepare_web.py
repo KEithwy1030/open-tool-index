@@ -5,12 +5,27 @@ from pathlib import Path
 import re
 import shutil
 import xml.etree.ElementTree as ET
+from refresh_github import repo_from, valid_date, validated_snapshot_record
 
 ROOT=Path(__file__).resolve().parents[1]
 SITE="https://zer-0ne.github.io/open-tool-index/"
 PAGES=("about","legal","terms","privacy","security","license","editorial-policy","accessibility","contribute","contact")
 
 def slug(s):return re.sub(r"[^a-z0-9]+","-",s.lower()).strip("-")
+
+def sanitize_snapshot(entries,snapshot):
+    if not isinstance(snapshot,dict) or snapshot.get("schema_version")!=1:
+        raise ValueError("Unsupported metadata schema")
+    records=snapshot.get("records",{})
+    if not isinstance(records,dict):raise ValueError("Invalid metadata records")
+    public_records={}
+    for entry in entries:
+        repo=repo_from(entry)
+        if repo and entry["id"] in records:
+            public_records[entry["id"]]=validated_snapshot_record(repo,records[entry["id"]])
+    stamp=snapshot.get("generated_at")
+    return {"schema_version":1,"generated_at":stamp if valid_date(stamp) else None,
+            "records":dict(sorted(public_records.items()))}
 
 def main():
     web=ROOT/"web";data=web/"data";public=web/"public"
@@ -36,9 +51,10 @@ def main():
         # No fabricated placeholder values: no star rankings until a snapshot.
         metadata.write_text('{"schema_version":1,"generated_at":null,"records":{}}\n')
     snapshot=json.loads(metadata.read_text())
-    if snapshot.get("schema_version")!=1:raise ValueError("Unsupported metadata schema")
-    ids={e["id"] for e in catalog["entries"]}
-    snapshot["records"]={k:v for k,v in snapshot.get("records",{}).items() if k in ids}
-    (public/"github-metadata.json").write_text(json.dumps(snapshot,indent=2)+"\n")
+    snapshot=sanitize_snapshot(catalog["entries"],snapshot)
+    # The same allowlisted values serve browser assets and component props.
+    payload=json.dumps(snapshot,indent=2)+"\n"
+    if metadata.read_text()!=payload:metadata.write_text(payload)
+    (public/"github-metadata.json").write_text(payload)
     print(f"Prepared {len(catalog['entries'])} tools, {len(categories)} categories and {len(PAGES)} policy pages.")
 if __name__=="__main__":main()

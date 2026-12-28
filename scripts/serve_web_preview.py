@@ -16,6 +16,10 @@ class Handler(SimpleHTTPRequestHandler):
         if ROOT.resolve() not in target.parents and target!=ROOT.resolve():
             return str(ROOT/"__not_found__")
         return str(target)
+    def copyfile(self,source,outputfile):
+        # A Next.js navigation can cancel an in-flight prefetch.
+        try:super().copyfile(source,outputfile)
+        except (BrokenPipeError,ConnectionResetError):pass
     def log_message(self,fmt,*args):pass
 if __name__=="__main__":
     a=argparse.ArgumentParser();a.add_argument("--port",type=int,default=8765);args=a.parse_args()

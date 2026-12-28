@@ -33,7 +33,8 @@ const document: ReadmeDocument = {
 
 test("actual Markdown renderer keeps formatting but never renders remote images or dangerous links", () => {
   const html = renderToStaticMarkup(<ReadmeMarkdown document={document} />);
-  assert.match(html, /<h1>A public README<\/h1>/);
+  assert.match(html, /<h3>A public README<\/h3>/);
+  assert.doesNotMatch(html, /<h[12](?:\s|>)/);
   assert.match(html, /href="https:\/\/github\.com\/test-owner\/public\.repo\/blob\/main\/docs\/guide\.md"/);
   assert.match(html, /<table>/);
   assert.match(html, /Image omitted: Tracking pixel/);

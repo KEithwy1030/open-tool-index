@@ -38,7 +38,7 @@ def render_site(entries, base_url):
         key = slug(category)
         n = len(group)
         nav.append(f'<li><a data-category-link="{h(key)}" href="#category-{h(key)}"><span>{h(category)}</span><span class="nav-count">{n}</span></a></li>')
-        cards.append(f'<li><a data-category-link="{h(key)}" href="#category-{h(key)}"><span class="subject-number">{index:02d} /</span><strong>{h(category)}</strong><span class="subject-meta"><span class="nav-count">{n}</span> { "listing" if n == 1 else "listings" } <span class="subject-arrow" aria-hidden="true">↗</span></span></a></li>')
+        cards.append(f'<li><a data-category-link="{h(key)}" href="#category-{h(key)}"><span class="subject-number">{index:02d} /</span><strong>{h(category)}</strong><span class="subject-meta"><span class="nav-count">{n}</span> { "listing" if n == 1 else "listings" } <span class="subject-arrow" aria-hidden="true">→</span></span></a></li>')
         options.append(f'<option value="{h(key)}">{h(category)}</option>')
         articles = []
         for e in group:
@@ -46,7 +46,7 @@ def render_site(entries, base_url):
                 e['kind'], e['pricing'], e['license'], e['url'], e['source'], e['verification']]))
             tags = ''.join(f'<li>{h(t)}</li>' for t in e['tags'])
             article = f'''<article class="tool" id="tool-{h(e['id'])}" data-search="{search}" data-interfaces="{h(' '.join(e['interfaces']))}">
-  <h4 class="tool-title"><a href="{h(e['url'])}"><span>{h(e['name'])}</span><span class="arrow" aria-hidden="true">↗</span></a></h4>
+  <h4 class="tool-title"><a href="{h(e['url'])}"><span>{h(e['name'])}</span><span class="arrow" aria-hidden="true">→</span></a></h4>
   <p class="tool-summary">{h(e['summary'])}</p>
   <ul class="tags" aria-label="Tags">{tags}</ul>
   <dl class="metadata">
@@ -55,12 +55,12 @@ def render_site(entries, base_url):
     <div><dt>Pricing</dt><dd>{h(label(e['pricing']))}</dd></div>
     <div><dt>License</dt><dd>{h(label(e['license']))}</dd></div>
     <div><dt>Checked</dt><dd><time datetime="{h(e['checked'])}">{h(e['checked'])}</time> · {h(label(e['verification']))}</dd></div>
-    <div><dt>Source</dt><dd><a href="{h(e['source'])}" aria-label="Official source for {h(e['name'])}">View source ↗</a></dd></div>
+    <div><dt>Source</dt><dd><a href="{h(e['source'])}" aria-label="Official source for {h(e['name'])}">View source →</a></dd></div>
   </dl>
 </article>'''
             articles.append(article)
         sections.append(f'''<section class="category-section" tabindex="-1" id="category-{h(key)}" data-category="{h(key)}" aria-labelledby="title-{h(key)}">
-  <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">{index:02d}.</span><h3 id="title-{h(key)}">{h(category)}</h3></div><div class="category-heading-info"><span class="category-count">{n} {'listing' if n == 1 else 'listings'}</span><a href="category/{h(key)}.html" class="category-page">Category page ↗</a></div></div>
+  <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">{index:02d}.</span><h3 id="title-{h(key)}">{h(category)}</h3></div><div class="category-heading-info"><span class="category-count">{n} {'listing' if n == 1 else 'listings'}</span><a href="category/{h(key)}.html" class="category-page">Category page →</a></div></div>
   <div class="tool-grid">{''.join(articles)}</div>
 </section>''')
     template = Template((ROOT / 'templates/editorial.html').read_text(encoding='utf-8'))
