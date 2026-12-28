@@ -1,0 +1,704 @@
+{
+  "schema_version": "1.0",
+  "count": 32,
+  "entries": [
+    {
+      "id": "langgraph",
+      "name": "LangGraph",
+      "category": "AI & Agents",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "source": "https://github.com/langchain-ai/langgraph",
+      "summary": "Build stateful agent workflows and orchestration graphs.",
+      "tags": [
+        "agent framework",
+        "workflow",
+        "orchestration"
+      ],
+      "interfaces": [
+        "sdk"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "llamaindex",
+      "name": "LlamaIndex",
+      "category": "AI & Agents",
+      "url": "https://github.com/run-llama/llama_index",
+      "source": "https://github.com/run-llama/llama_index",
+      "summary": "Connect private data and retrieval workflows to language models.",
+      "tags": [
+        "rag",
+        "retrieval",
+        "indexing"
+      ],
+      "interfaces": [
+        "sdk"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "category": "AI & Agents",
+      "url": "https://github.com/ollama/ollama",
+      "source": "https://github.com/ollama/ollama",
+      "summary": "Run language models locally through a CLI and API.",
+      "tags": [
+        "local llm",
+        "cpu gpu",
+        "model serving"
+      ],
+      "interfaces": [
+        "cli",
+        "api",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "github-mcp-server",
+      "name": "GitHub MCP Server",
+      "category": "MCP & Agent Tools",
+      "url": "https://github.com/github/github-mcp-server",
+      "source": "https://github.com/github/github-mcp-server",
+      "summary": "Expose GitHub repositories, issues and pull requests to MCP clients.",
+      "tags": [
+        "mcp",
+        "github",
+        "source control"
+      ],
+      "interfaces": [
+        "mcp",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "mcp-registry",
+      "name": "MCP Registry",
+      "category": "MCP & Agent Tools",
+      "url": "https://github.com/modelcontextprotocol/registry",
+      "source": "https://github.com/modelcontextprotocol/registry",
+      "summary": "Discover and publish Model Context Protocol server metadata.",
+      "tags": [
+        "mcp servers",
+        "registry",
+        "discovery"
+      ],
+      "interfaces": [
+        "api",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "playwright-mcp",
+      "name": "Playwright MCP",
+      "category": "MCP & Agent Tools",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "source": "https://github.com/microsoft/playwright-mcp",
+      "summary": "Give MCP clients browser automation through Playwright.",
+      "tags": [
+        "mcp",
+        "browser automation",
+        "testing"
+      ],
+      "interfaces": [
+        "mcp"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "bruno",
+      "name": "Bruno",
+      "category": "Developer Tools",
+      "url": "https://github.com/usebruno/bruno",
+      "source": "https://github.com/usebruno/bruno",
+      "summary": "Store and run API request collections in local files.",
+      "tags": [
+        "api client",
+        "rest",
+        "git"
+      ],
+      "interfaces": [
+        "desktop",
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "hoppscotch",
+      "name": "Hoppscotch",
+      "category": "Developer Tools",
+      "url": "https://github.com/hoppscotch/hoppscotch",
+      "source": "https://github.com/hoppscotch/hoppscotch",
+      "summary": "Explore and test HTTP APIs from a web interface.",
+      "tags": [
+        "api testing",
+        "rest",
+        "developer tools"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "mise",
+      "name": "mise",
+      "category": "Developer Tools",
+      "url": "https://github.com/jdx/mise",
+      "source": "https://github.com/jdx/mise",
+      "summary": "Manage language runtimes and developer task environments.",
+      "tags": [
+        "version manager",
+        "runtimes",
+        "cli"
+      ],
+      "interfaces": [
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "zed",
+      "name": "Zed",
+      "category": "Developer Tools",
+      "url": "https://github.com/zed-industries/zed",
+      "source": "https://github.com/zed-industries/zed",
+      "summary": "Edit code in a collaborative native editor.",
+      "tags": [
+        "code editor",
+        "ide",
+        "rust"
+      ],
+      "interfaces": [
+        "desktop"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "coolify",
+      "name": "Coolify",
+      "category": "Self-hosting & DevOps",
+      "url": "https://github.com/coollabsio/coolify",
+      "source": "https://github.com/coollabsio/coolify",
+      "summary": "Deploy apps and services onto infrastructure you control.",
+      "tags": [
+        "paas",
+        "hosting",
+        "docker"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "dokploy",
+      "name": "Dokploy",
+      "category": "Self-hosting & DevOps",
+      "url": "https://github.com/Dokploy/dokploy",
+      "source": "https://github.com/Dokploy/dokploy",
+      "summary": "Manage application deployments and databases on your own server.",
+      "tags": [
+        "docker",
+        "paas",
+        "deployment"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "uptime-kuma",
+      "name": "Uptime Kuma",
+      "category": "Self-hosting & DevOps",
+      "url": "https://github.com/louislam/uptime-kuma",
+      "source": "https://github.com/louislam/uptime-kuma",
+      "summary": "Monitor uptime for web services and other targets.",
+      "tags": [
+        "monitoring",
+        "status page",
+        "observability"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "meilisearch",
+      "name": "Meilisearch",
+      "category": "Data & Infrastructure",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "source": "https://github.com/meilisearch/meilisearch",
+      "summary": "Add fast full-text search to applications.",
+      "tags": [
+        "search engine",
+        "typo tolerance",
+        "index"
+      ],
+      "interfaces": [
+        "api",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "qdrant",
+      "name": "Qdrant",
+      "category": "Data & Infrastructure",
+      "url": "https://github.com/qdrant/qdrant",
+      "source": "https://github.com/qdrant/qdrant",
+      "summary": "Store vectors and run similarity searches.",
+      "tags": [
+        "vector database",
+        "semantic search",
+        "rag"
+      ],
+      "interfaces": [
+        "api",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "valkey",
+      "name": "Valkey",
+      "category": "Data & Infrastructure",
+      "url": "https://github.com/valkey-io/valkey",
+      "source": "https://github.com/valkey-io/valkey",
+      "summary": "Use an in-memory data store for caches and data structures.",
+      "tags": [
+        "cache",
+        "key value",
+        "redis alternative"
+      ],
+      "interfaces": [
+        "api",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "authentik",
+      "name": "Authentik",
+      "category": "Privacy & Security",
+      "url": "https://github.com/goauthentik/authentik",
+      "source": "https://github.com/goauthentik/authentik",
+      "summary": "Manage identity, access and single sign-on.",
+      "tags": [
+        "authentication",
+        "identity",
+        "sso"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "trivy",
+      "name": "Trivy",
+      "category": "Privacy & Security",
+      "url": "https://github.com/aquasecurity/trivy",
+      "source": "https://github.com/aquasecurity/trivy",
+      "summary": "Scan software artifacts and configuration for security issues.",
+      "tags": [
+        "vulnerability scanning",
+        "sbom",
+        "containers"
+      ],
+      "interfaces": [
+        "cli"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "vaultwarden",
+      "name": "Vaultwarden",
+      "category": "Privacy & Security",
+      "url": "https://github.com/dani-garcia/vaultwarden",
+      "source": "https://github.com/dani-garcia/vaultwarden",
+      "summary": "Host a server compatible with Bitwarden clients.",
+      "tags": [
+        "password manager",
+        "vault",
+        "privacy"
+      ],
+      "interfaces": [
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "affine",
+      "name": "AFFiNE",
+      "category": "Productivity & Collaboration",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "source": "https://github.com/toeverything/AFFiNE",
+      "summary": "Combine documents, whiteboards and collaborative planning.",
+      "tags": [
+        "workspace",
+        "knowledge base",
+        "notes"
+      ],
+      "interfaces": [
+        "web",
+        "desktop",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy",
+      "category": "Productivity & Collaboration",
+      "url": "https://github.com/AppFlowy-IO/AppFlowy",
+      "source": "https://github.com/AppFlowy-IO/AppFlowy",
+      "summary": "Organize documents, tasks and projects in a workspace.",
+      "tags": [
+        "notes",
+        "workspace",
+        "notion alternative"
+      ],
+      "interfaces": [
+        "web",
+        "desktop",
+        "mobile",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "category": "Productivity & Collaboration",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "source": "https://github.com/excalidraw/excalidraw",
+      "summary": "Draw diagrams and collaborative whiteboard sketches.",
+      "tags": [
+        "diagram",
+        "whiteboard",
+        "design"
+      ],
+      "interfaces": [
+        "web",
+        "sdk"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "paperless-ngx",
+      "name": "Paperless-ngx",
+      "category": "Documents & Files",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "source": "https://github.com/paperless-ngx/paperless-ngx",
+      "summary": "Organize and search digitized documents.",
+      "tags": [
+        "document management",
+        "ocr",
+        "archive"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "stirling-pdf",
+      "name": "Stirling PDF",
+      "category": "Documents & Files",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "source": "https://github.com/Stirling-Tools/Stirling-PDF",
+      "summary": "Work with PDF files using a self-hosted toolkit.",
+      "tags": [
+        "pdf",
+        "convert",
+        "documents"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "formbricks",
+      "name": "Formbricks",
+      "category": "Indie Products & SaaS",
+      "url": "https://github.com/formbricks/formbricks",
+      "source": "https://github.com/formbricks/formbricks",
+      "summary": "Run surveys and gather user feedback.",
+      "tags": [
+        "survey",
+        "feedback",
+        "product research"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "plausible-community-edition",
+      "name": "Plausible Community Edition",
+      "category": "Indie Products & SaaS",
+      "url": "https://github.com/plausible/analytics",
+      "source": "https://github.com/plausible/analytics",
+      "summary": "Collect website analytics with a privacy-oriented approach.",
+      "tags": [
+        "web analytics",
+        "traffic",
+        "privacy"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "tally",
+      "name": "Tally",
+      "category": "Indie Products & SaaS",
+      "url": "https://tally.so/",
+      "source": "https://tally.so/help/create-a-form",
+      "summary": "Create forms and surveys with a document-style editor.",
+      "tags": [
+        "forms",
+        "surveys",
+        "no code"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "check-provider",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "twenty",
+      "name": "Twenty",
+      "category": "Indie Products & SaaS",
+      "url": "https://github.com/twentyhq/twenty",
+      "source": "https://github.com/twentyhq/twenty",
+      "summary": "Manage customer relationships and sales data.",
+      "tags": [
+        "crm",
+        "sales",
+        "customer management"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "figma",
+      "name": "Figma",
+      "category": "Design & Media",
+      "url": "https://www.figma.com/",
+      "source": "https://www.figma.com/ui-design-tool/",
+      "summary": "Design interfaces and collaborate on prototypes with teammates.",
+      "tags": [
+        "ui ux",
+        "design",
+        "prototyping"
+      ],
+      "interfaces": [
+        "web",
+        "desktop"
+      ],
+      "kind": "hosted-product",
+      "pricing": "check-provider",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "losslesscut",
+      "name": "LosslessCut",
+      "category": "Design & Media",
+      "url": "https://github.com/mifi/lossless-cut",
+      "source": "https://github.com/mifi/lossless-cut",
+      "summary": "Trim and rearrange media without unnecessary re-encoding.",
+      "tags": [
+        "video editor",
+        "ffmpeg",
+        "trim"
+      ],
+      "interfaces": [
+        "desktop"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "category": "Design & Media",
+      "url": "https://github.com/penpot/penpot",
+      "source": "https://github.com/penpot/penpot",
+      "summary": "Design interfaces and prototypes in a collaborative workspace.",
+      "tags": [
+        "ui ux",
+        "design",
+        "prototyping"
+      ],
+      "interfaces": [
+        "web",
+        "self-hosted"
+      ],
+      "kind": "public-source",
+      "pricing": "check-provider",
+      "license": "check-repository",
+      "checked": "2026-12-28",
+      "verification": "public-nonarchived-repository"
+    },
+    {
+      "id": "photopea",
+      "name": "Photopea",
+      "category": "Design & Media",
+      "url": "https://www.photopea.com/",
+      "source": "https://www.photopea.com/learn/",
+      "summary": "Edit photos and layered graphics directly in a web browser.",
+      "tags": [
+        "image editor",
+        "photo editing",
+        "psd"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "check-provider",
+      "license": "not-assessed",
+      "checked": "2026-12-28",
+      "verification": "official-product-site"
+    }
+  ]
+}

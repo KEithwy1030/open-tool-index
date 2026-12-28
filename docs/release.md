@@ -20,3 +20,6 @@ Actual workflow templates are in `automation/`. They are **not active workflows 
 - [Public/private feature availability](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches)
 - [Native merge queue eligibility](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/managing-a-merge-queue)
 - [Pages custom workflows](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)
+
+## Next.js successor
+The active candidate web application is `web/`, not the earlier plain-HTML homepage. Run the reproducible local commands in [web-app.md](web-app.md). The updated Pages workflow template builds and uploads `web/out`, refreshes public GitHub statistics on main changes and daily, and remains inactive while private. Branch-publishing `docs/` would serve the old HTML, not this Next.js application; use the updated Actions flow for the full candidate.

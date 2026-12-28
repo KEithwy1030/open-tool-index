@@ -50,3 +50,5 @@ flowchart LR
 Track GitHub Traffic (unique visitors and referring sites, limited retention), meaningful external PRs and accepted distinct contributors, median review delay, broken-link removals, search impression/click data if site is indexed, and reproducible agent retrieval tests. Record observations with date and query; zero is a valid baseline. Never equate stars with real users. Rank by relevance and source evidence, not payment or manufactured activity.
 
 Targets (not guarantees): first 10 distinct outside contributors, 50 reliable listings across high-use categories, median review within 48 hours, 0 known malicious links, and improve discoverability on 20 long-tail queries. Limit automation to read-only monitoring until separately approved.
+
+**Ranking revision:** The owner requested star-based default web discovery within categories, with forks and name as tie-breakers. Treat stars only as a popularity signal; show snapshot dates, label missing/stale counts, keep all catalogue entries discoverable and offer alternative ordering. No paid or fabricated rankings.
