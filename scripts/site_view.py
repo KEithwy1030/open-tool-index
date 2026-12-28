@@ -33,11 +33,12 @@ def render_site(entries, base_url):
     for entry in entries:
         cats[entry['category']].append(entry)
         interfaces.update(entry['interfaces'])
-    nav, options, sections = [], [], []
-    for category, group in cats.items():
+    nav, cards, options, sections = [], [], [], []
+    for index, (category, group) in enumerate(cats.items(), 1):
         key = slug(category)
         n = len(group)
         nav.append(f'<li><a data-category-link="{h(key)}" href="#category-{h(key)}"><span>{h(category)}</span><span class="nav-count">{n}</span></a></li>')
+        cards.append(f'<li><a data-category-link="{h(key)}" href="#category-{h(key)}"><span class="subject-number">{index:02d} /</span><strong>{h(category)}</strong><span class="subject-meta"><span class="nav-count">{n}</span> { "listing" if n == 1 else "listings" } <span class="subject-arrow" aria-hidden="true">↗</span></span></a></li>')
         options.append(f'<option value="{h(key)}">{h(category)}</option>')
         articles = []
         for e in group:
@@ -58,15 +59,15 @@ def render_site(entries, base_url):
   </dl>
 </article>'''
             articles.append(article)
-        sections.append(f'''<section class="category-section" id="category-{h(key)}" data-category="{h(key)}" aria-labelledby="title-{h(key)}">
-  <div class="category-heading"><h3 id="title-{h(key)}">{h(category)}</h3><span class="category-count">{n} {'listing' if n == 1 else 'listings'}</span></div>
+        sections.append(f'''<section class="category-section" tabindex="-1" id="category-{h(key)}" data-category="{h(key)}" aria-labelledby="title-{h(key)}">
+  <div class="category-heading"><div class="category-title"><span class="category-index" aria-hidden="true">{index:02d}.</span><h3 id="title-{h(key)}">{h(category)}</h3></div><div class="category-heading-info"><span class="category-count">{n} {'listing' if n == 1 else 'listings'}</span><a href="category/{h(key)}.html" class="category-page">Category page ↗</a></div></div>
   <div class="tool-grid">{''.join(articles)}</div>
 </section>''')
     template = Template((ROOT / 'templates/editorial.html').read_text(encoding='utf-8'))
     index_html = template.substitute(
         contribution_url=h(base_url.rstrip('/') + '/blob/main/CONTRIBUTING.md'),
         repository_url=h(base_url), entry_count=len(entries), category_count=len(cats),
-        category_options=''.join(options), category_nav=''.join(nav),
+        category_options=''.join(options), category_nav=''.join(nav), category_cards=''.join(cards),
         interface_options=''.join(f'<option value="{h(value)}">{h(value)}</option>' for value in sorted(interfaces)),
         sections='\n'.join(sections)
     )

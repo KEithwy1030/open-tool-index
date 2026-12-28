@@ -1,20 +1,24 @@
 # Open Tool Index
-> Community-maintained software and startup catalog for humans and AI agents.
+> Open directory of useful software for humans and AI agents.
 
 ## Catalog
-
-- [Structured catalog](https://github.com/Zer-0ne/open-tool-index/blob/main/catalog.json): Filter entries by category, tags, interfaces and source.
-- [README](https://github.com/Zer-0ne/open-tool-index): Human-readable directory.
-- [Contribution guide](https://github.com/Zer-0ne/open-tool-index/blob/main/CONTRIBUTING.md): Submit or correct entries.
+- [Structured catalog](https://zer-0ne.github.io/open-tool-index/catalog.json): Filter by category, tags and interfaces.
+- [Directory](https://zer-0ne.github.io/open-tool-index/): All listings and official sources.
+- [Submit a tool](https://zer-0ne.github.io/open-tool-index/contribute.html): Contribution helper.
 
 ## Categories
-- [AI & Agents](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/ai-agents.md)
-- [MCP & Agent Tools](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/mcp-agent-tools.md)
-- [Developer Tools](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/developer-tools.md)
-- [Self-hosting & DevOps](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/self-hosting-devops.md)
-- [Data & Infrastructure](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/data-infrastructure.md)
-- [Privacy & Security](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/privacy-security.md)
-- [Productivity & Collaboration](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/productivity-collaboration.md)
-- [Documents & Files](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/documents-files.md)
-- [Indie Products & SaaS](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/indie-products-saas.md)
-- [Design & Media](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/design-media.md)
+- [AI & Agents](https://zer-0ne.github.io/open-tool-index/category/ai-agents.html)
+- [MCP & Agent Tools](https://zer-0ne.github.io/open-tool-index/category/mcp-agent-tools.html)
+- [Developer Tools](https://zer-0ne.github.io/open-tool-index/category/developer-tools.html)
+- [Self-hosting & DevOps](https://zer-0ne.github.io/open-tool-index/category/self-hosting-devops.html)
+- [Data & Infrastructure](https://zer-0ne.github.io/open-tool-index/category/data-infrastructure.html)
+- [Privacy & Security](https://zer-0ne.github.io/open-tool-index/category/privacy-security.html)
+- [Productivity & Collaboration](https://zer-0ne.github.io/open-tool-index/category/productivity-collaboration.html)
+- [Documents & Files](https://zer-0ne.github.io/open-tool-index/category/documents-files.html)
+- [Indie Products & SaaS](https://zer-0ne.github.io/open-tool-index/category/indie-products-saas.html)
+- [Design & Media](https://zer-0ne.github.io/open-tool-index/category/design-media.html)
+
+## Trust
+- [Editorial policy](https://zer-0ne.github.io/open-tool-index/editorial-policy.html)
+- [Security](https://zer-0ne.github.io/open-tool-index/security.html)
+- [License](https://zer-0ne.github.io/open-tool-index/license.html)
