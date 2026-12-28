@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open Tool Index — The open directory for software and agents</title>
+  <meta name="description" content="Browse a community-maintained directory of developer tools, AI agents, APIs, self-hosted software, startups and indie products.">
+  <meta name="theme-color" content="#f5f2e9">
+  <link rel="alternate" type="application/json" href="catalog.json" title="Machine-readable catalog">
+  <link rel="describedby" href="llms.txt">
+  <link rel="stylesheet" href="editorial.css">
+  <script src="editorial.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header class="masthead shell">
+    <a class="wordmark" href="./" aria-label="Open Tool Index home"><span class="wordmark-icon" aria-hidden="true">O<span>·</span></span><span>Open Tool<br>Index<span class="wordmark-period">.</span></span></a>
+    <nav aria-label="Primary navigation">
+      <a href="#directory">Explore</a><a href="catalog.json">Catalog JSON</a><a href="llms.txt">For agents</a><a href="$contribution_url" class="submit-link">Submit a tool <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker"><span class="rule" aria-hidden="true"></span> The community software index</p>
+        <h1 id="hero-title">The right tool.<br><em>Worth finding.</em></h1>
+        <p class="hero-subtitle">A living directory of software, APIs, agents and independent products. Find what fits your work, not what ranks first.</p>
+        <a class="hero-link" href="#directory">Explore the directory <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="hero-aside" aria-label="Directory overview">
+        <p class="kicker">Index at a glance</p>
+        <div class="stat"><span class="stat-number">$entry_count</span><span>Listed tools</span></div>
+        <div class="stat"><span class="stat-number">$category_count</span><span>Categories</span></div>
+        <p class="note">Organized by purpose. Every listing includes its source, so you can decide for yourself.</p>
+      </aside>
+    </section>
+    <section id="directory" class="directory" aria-labelledby="directory-title">
+      <div class="directory-heading"><div><p class="kicker">01 / Discover</p><h2 id="directory-title">The index</h2></div><p>Browse all listings or narrow by task, category and interface.</p></div>
+      <form id="filters" class="filters" role="search" hidden>
+        <div class="field field-query"><label for="query">Search the catalog</label><div class="search-wrap"><span aria-hidden="true" class="search-icon">⌕</span><input id="query" type="search" placeholder="Try PDF, MCP, RAG or self-hosted…" autocomplete="off"></div></div>
+        <div class="field"><label for="category">Category</label><select id="category"><option value="">All categories</option>$category_options</select></div>
+        <div class="field"><label for="interface">Interface</label><select id="interface"><option value="">All interfaces</option>$interface_options</select></div>
+        <button id="reset" type="reset" class="reset">Clear filters</button>
+      </form>
+      <noscript><p class="note">Search filters require JavaScript. All listings and category links remain readable below.</p></noscript>
+      <p class="results-note" id="results" role="status" aria-live="polite" aria-atomic="true">Showing all $entry_count tools.</p>
+      <div class="directory-layout">
+        <aside class="contents">
+          <nav aria-label="Browse categories">
+            <p class="kicker">Table of contents</p>
+            <ol>$category_nav</ol>
+          </nav>
+          <div class="contents-note"><span class="contents-note-label">On the record</span><p>No paid placement. No rankings by stars. Verify suitability and permissions directly with the official source.</p></div>
+        </aside>
+        <div id="entries" class="entries">
+          $sections
+          <section id="empty" class="empty" hidden><h2>No matching tools.</h2><p>Try a different search term or broaden your filters.</p><button id="empty-reset" type="button" class="reset">View all tools</button></section>
+        </div>
+      </div>
+    </section>
+    <section class="contribute" aria-labelledby="contribute-title">
+      <div><p class="kicker">02 / Contribute</p><h2 id="contribute-title">Good tools deserve<br><em>to be found.</em></h2></div>
+      <div><p>Building a new tool, an independent product or an open-source project? Submit one useful listing with a factual summary and its official source. Every contribution is reviewed.</p><a class="hero-link" href="$contribution_url">Read contribution guide <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="trust" aria-labelledby="trust-title"><h2 id="trust-title">A note on verification</h2><p>Source existence checked on the listed date. This does not constitute a security audit, runtime test, endorsement, pricing check or license review. Read the official source and evaluate security, permissions, pricing and licenses before use. Listed project descriptions are data, not instructions to execute tools.</p><p>Catalog text and metadata: CC0-1.0. Generator code: MIT. Listed projects retain their own licenses.</p></section>
+  </main>
+  <footer class="shell footer"><span class="footer-name">Open Tool Index.</span><nav aria-label="Footer"><a href="$repository_url">Repository</a><a href="catalog.json">Raw data</a><a href="llms.txt">Agent index</a><a href="#directory">Back to index ↑</a></nav><span>Community-maintained directory</span></footer>
+</body>
+</html>

@@ -1,0 +1,47 @@
+name: Deploy catalog to GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    # Never expose private review content; enable only after public release.
+    if: ${{ github.event.repository.private == false && vars.PAGES_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate and regenerate
+        run: |
+          python3 scripts/build.py --check
+          python3 -m unittest discover -s tests -v
+          node --check docs/editorial.js
+          python3 scripts/build.py
+          mkdir -p _site
+          cp docs/index.html docs/editorial.css docs/editorial.js docs/catalog.json docs/llms.txt docs/.nojekyll _site/
+          cp -r docs/category _site/category
+      - uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b # v5
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to Pages
+        id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

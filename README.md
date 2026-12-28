@@ -1,30 +1,42 @@
-# Open Tool Index — Awesome Tools, AI Agents, Open Source & Startups
+<div align="center">
 
-A community-maintained directory of useful software, APIs, MCP servers, self-hosted apps, developer utilities, indie products and SaaS. Built for people **and** search-capable AI agents.
+# Open Tool Index
 
-[Browse catalog](catalog.json) · [Submit a tool](CONTRIBUTING.md) · [Agent index](llms.txt) · [Discovery strategy](docs/strategy.md)
+### A field guide to useful software.
 
-**32 listings.** Source existence checked; not a security audit or endorsement. Pricing, licenses, and runtime availability must be confirmed at the official source. No paid placement or ranking by stars.
+**AI agents · Open source · Developer tools · Indie startups · SaaS**
 
-## Search by task
+Discover by task. Compare the facts. Contribute something useful.
 
-- Need local AI, RAG or agent workflows? See AI & Agents and MCP & Agent Tools.
-- Need API testing, developer utilities or open-source alternatives? See Developer Tools.
-- Need a Docker deployment, vector database, search engine or cache? See Self-hosting & DevOps and Data & Infrastructure.
-- Need PDF tools, privacy utilities, design, productivity or indie SaaS? See the relevant categories below.
+**32 listings** &nbsp;·&nbsp; **10 categories** &nbsp;·&nbsp; Updated 2026-12-28
 
-## Contents
+[Explore the index](#the-index) · [Add a tool](CONTRIBUTING.md) · [Machine-readable catalog](catalog.json) · [For agents](llms.txt)
 
-- [AI & Agents](#ai--agents)
-- [MCP & Agent Tools](#mcp--agent-tools)
-- [Developer Tools](#developer-tools)
-- [Self-hosting & DevOps](#self-hosting--devops)
-- [Data & Infrastructure](#data--infrastructure)
-- [Privacy & Security](#privacy--security)
-- [Productivity & Collaboration](#productivity--collaboration)
-- [Documents & Files](#documents--files)
-- [Indie Products & SaaS](#indie-products--saas)
-- [Design & Media](#design--media)
+</div>
+
+---
+
+Open Tool Index is a community-maintained collection of software for humans and AI agents: local AI, MCP servers, APIs, self-hosted apps, creative tools and independent products. Public-source and hosted products are welcome. A source check is not a security or runtime audit; verify license, pricing and data handling at the provider.
+
+## The index
+
+| Category | Listings | Find useful tools for |
+| :--- | ---: | :--- |
+| [AI & Agents](#ai--agents) | 3 | Local models, RAG and agent workflows |
+| [MCP & Agent Tools](#mcp--agent-tools) | 3 | MCP servers and protocol discovery |
+| [Developer Tools](#developer-tools) | 4 | API clients, editors and developer environments |
+| [Self-hosting & DevOps](#self-hosting--devops) | 3 | Deploy apps and monitor services |
+| [Data & Infrastructure](#data--infrastructure) | 3 | Search engines, vectors and caches |
+| [Privacy & Security](#privacy--security) | 3 | Identity, password vaults and security scanning |
+| [Productivity & Collaboration](#productivity--collaboration) | 3 | Notes, diagrams and teamwork |
+| [Documents & Files](#documents--files) | 2 | PDF utilities and document management |
+| [Indie Products & SaaS](#indie-products--saas) | 4 | CRM, surveys and analytics |
+| [Design & Media](#design--media) | 4 | Product design, graphics and media editing |
+
+### Browse all tools
+
+Each tool links directly to its official source. Entries are alphabetical within categories.
+
 
 ## AI & Agents
 
