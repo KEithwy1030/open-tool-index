@@ -1,0 +1,24 @@
+{
+  "id": "appflowy",
+  "name": "AppFlowy",
+  "category": "Productivity & Collaboration",
+  "url": "https://github.com/AppFlowy-IO/AppFlowy",
+  "source": "https://github.com/AppFlowy-IO/AppFlowy",
+  "summary": "Organize documents, tasks and projects in a workspace.",
+  "tags": [
+    "notes",
+    "workspace",
+    "notion alternative"
+  ],
+  "interfaces": [
+    "web",
+    "desktop",
+    "mobile",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

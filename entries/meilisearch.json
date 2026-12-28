@@ -1,0 +1,22 @@
+{
+  "id": "meilisearch",
+  "name": "Meilisearch",
+  "category": "Data & Infrastructure",
+  "url": "https://github.com/meilisearch/meilisearch",
+  "source": "https://github.com/meilisearch/meilisearch",
+  "summary": "Add fast full-text search to applications.",
+  "tags": [
+    "search engine",
+    "typo tolerance",
+    "index"
+  ],
+  "interfaces": [
+    "api",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

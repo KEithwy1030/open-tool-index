@@ -1,0 +1,21 @@
+{
+  "id": "tally",
+  "name": "Tally",
+  "category": "Indie Products & SaaS",
+  "url": "https://tally.so/",
+  "source": "https://tally.so/help/create-a-form",
+  "summary": "Create forms and surveys with a document-style editor.",
+  "tags": [
+    "forms",
+    "surveys",
+    "no code"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "check-provider",
+  "license": "not-assessed",
+  "checked": "2026-12-28",
+  "verification": "official-product-site"
+}

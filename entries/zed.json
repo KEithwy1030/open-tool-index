@@ -1,0 +1,21 @@
+{
+  "id": "zed",
+  "name": "Zed",
+  "category": "Developer Tools",
+  "url": "https://github.com/zed-industries/zed",
+  "source": "https://github.com/zed-industries/zed",
+  "summary": "Edit code in a collaborative native editor.",
+  "tags": [
+    "code editor",
+    "ide",
+    "rust"
+  ],
+  "interfaces": [
+    "desktop"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "coolify",
+  "name": "Coolify",
+  "category": "Self-hosting & DevOps",
+  "url": "https://github.com/coollabsio/coolify",
+  "source": "https://github.com/coollabsio/coolify",
+  "summary": "Deploy apps and services onto infrastructure you control.",
+  "tags": [
+    "paas",
+    "hosting",
+    "docker"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

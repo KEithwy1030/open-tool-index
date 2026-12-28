@@ -1,0 +1,22 @@
+{
+  "id": "twenty",
+  "name": "Twenty",
+  "category": "Indie Products & SaaS",
+  "url": "https://github.com/twentyhq/twenty",
+  "source": "https://github.com/twentyhq/twenty",
+  "summary": "Manage customer relationships and sales data.",
+  "tags": [
+    "crm",
+    "sales",
+    "customer management"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

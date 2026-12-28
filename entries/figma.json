@@ -1,0 +1,22 @@
+{
+  "id": "figma",
+  "name": "Figma",
+  "category": "Design & Media",
+  "url": "https://www.figma.com/",
+  "source": "https://www.figma.com/ui-design-tool/",
+  "summary": "Design interfaces and collaborate on prototypes with teammates.",
+  "tags": [
+    "ui ux",
+    "design",
+    "prototyping"
+  ],
+  "interfaces": [
+    "web",
+    "desktop"
+  ],
+  "kind": "hosted-product",
+  "pricing": "check-provider",
+  "license": "not-assessed",
+  "checked": "2026-12-28",
+  "verification": "official-product-site"
+}

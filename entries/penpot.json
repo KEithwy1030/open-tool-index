@@ -1,0 +1,22 @@
+{
+  "id": "penpot",
+  "name": "Penpot",
+  "category": "Design & Media",
+  "url": "https://github.com/penpot/penpot",
+  "source": "https://github.com/penpot/penpot",
+  "summary": "Design interfaces and prototypes in a collaborative workspace.",
+  "tags": [
+    "ui ux",
+    "design",
+    "prototyping"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

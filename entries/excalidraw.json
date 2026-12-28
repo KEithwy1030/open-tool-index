@@ -1,0 +1,22 @@
+{
+  "id": "excalidraw",
+  "name": "Excalidraw",
+  "category": "Productivity & Collaboration",
+  "url": "https://github.com/excalidraw/excalidraw",
+  "source": "https://github.com/excalidraw/excalidraw",
+  "summary": "Draw diagrams and collaborative whiteboard sketches.",
+  "tags": [
+    "diagram",
+    "whiteboard",
+    "design"
+  ],
+  "interfaces": [
+    "web",
+    "sdk"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

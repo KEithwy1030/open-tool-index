@@ -1,0 +1,21 @@
+{
+  "id": "photopea",
+  "name": "Photopea",
+  "category": "Design & Media",
+  "url": "https://www.photopea.com/",
+  "source": "https://www.photopea.com/learn/",
+  "summary": "Edit photos and layered graphics directly in a web browser.",
+  "tags": [
+    "image editor",
+    "photo editing",
+    "psd"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "hosted-product",
+  "pricing": "check-provider",
+  "license": "not-assessed",
+  "checked": "2026-12-28",
+  "verification": "official-product-site"
+}

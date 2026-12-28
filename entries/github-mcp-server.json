@@ -1,0 +1,22 @@
+{
+  "id": "github-mcp-server",
+  "name": "GitHub MCP Server",
+  "category": "MCP & Agent Tools",
+  "url": "https://github.com/github/github-mcp-server",
+  "source": "https://github.com/github/github-mcp-server",
+  "summary": "Expose GitHub repositories, issues and pull requests to MCP clients.",
+  "tags": [
+    "mcp",
+    "github",
+    "source control"
+  ],
+  "interfaces": [
+    "mcp",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

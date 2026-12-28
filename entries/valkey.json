@@ -1,0 +1,22 @@
+{
+  "id": "valkey",
+  "name": "Valkey",
+  "category": "Data & Infrastructure",
+  "url": "https://github.com/valkey-io/valkey",
+  "source": "https://github.com/valkey-io/valkey",
+  "summary": "Use an in-memory data store for caches and data structures.",
+  "tags": [
+    "cache",
+    "key value",
+    "redis alternative"
+  ],
+  "interfaces": [
+    "api",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

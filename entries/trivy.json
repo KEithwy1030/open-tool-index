@@ -1,0 +1,21 @@
+{
+  "id": "trivy",
+  "name": "Trivy",
+  "category": "Privacy & Security",
+  "url": "https://github.com/aquasecurity/trivy",
+  "source": "https://github.com/aquasecurity/trivy",
+  "summary": "Scan software artifacts and configuration for security issues.",
+  "tags": [
+    "vulnerability scanning",
+    "sbom",
+    "containers"
+  ],
+  "interfaces": [
+    "cli"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

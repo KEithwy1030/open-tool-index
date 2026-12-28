@@ -1,0 +1,22 @@
+{
+  "id": "plausible-community-edition",
+  "name": "Plausible Community Edition",
+  "category": "Indie Products & SaaS",
+  "url": "https://github.com/plausible/analytics",
+  "source": "https://github.com/plausible/analytics",
+  "summary": "Collect website analytics with a privacy-oriented approach.",
+  "tags": [
+    "web analytics",
+    "traffic",
+    "privacy"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

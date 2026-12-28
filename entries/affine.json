@@ -1,0 +1,23 @@
+{
+  "id": "affine",
+  "name": "AFFiNE",
+  "category": "Productivity & Collaboration",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "source": "https://github.com/toeverything/AFFiNE",
+  "summary": "Combine documents, whiteboards and collaborative planning.",
+  "tags": [
+    "workspace",
+    "knowledge base",
+    "notes"
+  ],
+  "interfaces": [
+    "web",
+    "desktop",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

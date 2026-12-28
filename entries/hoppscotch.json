@@ -1,0 +1,22 @@
+{
+  "id": "hoppscotch",
+  "name": "Hoppscotch",
+  "category": "Developer Tools",
+  "url": "https://github.com/hoppscotch/hoppscotch",
+  "source": "https://github.com/hoppscotch/hoppscotch",
+  "summary": "Explore and test HTTP APIs from a web interface.",
+  "tags": [
+    "api testing",
+    "rest",
+    "developer tools"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

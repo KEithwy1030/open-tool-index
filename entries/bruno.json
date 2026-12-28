@@ -1,0 +1,22 @@
+{
+  "id": "bruno",
+  "name": "Bruno",
+  "category": "Developer Tools",
+  "url": "https://github.com/usebruno/bruno",
+  "source": "https://github.com/usebruno/bruno",
+  "summary": "Store and run API request collections in local files.",
+  "tags": [
+    "api client",
+    "rest",
+    "git"
+  ],
+  "interfaces": [
+    "desktop",
+    "cli"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

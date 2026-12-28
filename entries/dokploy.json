@@ -1,0 +1,22 @@
+{
+  "id": "dokploy",
+  "name": "Dokploy",
+  "category": "Self-hosting & DevOps",
+  "url": "https://github.com/Dokploy/dokploy",
+  "source": "https://github.com/Dokploy/dokploy",
+  "summary": "Manage application deployments and databases on your own server.",
+  "tags": [
+    "docker",
+    "paas",
+    "deployment"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

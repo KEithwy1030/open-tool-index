@@ -1,0 +1,21 @@
+{
+  "id": "langgraph",
+  "name": "LangGraph",
+  "category": "AI & Agents",
+  "url": "https://github.com/langchain-ai/langgraph",
+  "source": "https://github.com/langchain-ai/langgraph",
+  "summary": "Build stateful agent workflows and orchestration graphs.",
+  "tags": [
+    "agent framework",
+    "workflow",
+    "orchestration"
+  ],
+  "interfaces": [
+    "sdk"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "category": "Self-hosting & DevOps",
+  "url": "https://github.com/louislam/uptime-kuma",
+  "source": "https://github.com/louislam/uptime-kuma",
+  "summary": "Monitor uptime for web services and other targets.",
+  "tags": [
+    "monitoring",
+    "status page",
+    "observability"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

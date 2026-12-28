@@ -1,0 +1,20 @@
+# Open Tool Index
+> Community-maintained software and startup catalog for humans and AI agents.
+
+## Catalog
+
+- [Structured catalog](https://github.com/Zer-0ne/open-tool-index/blob/main/catalog.json): Filter entries by category, tags, interfaces and source.
+- [README](https://github.com/Zer-0ne/open-tool-index): Human-readable directory.
+- [Contribution guide](https://github.com/Zer-0ne/open-tool-index/blob/main/CONTRIBUTING.md): Submit or correct entries.
+
+## Categories
+- [AI & Agents](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/ai-agents.md)
+- [MCP & Agent Tools](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/mcp-agent-tools.md)
+- [Developer Tools](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/developer-tools.md)
+- [Self-hosting & DevOps](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/self-hosting-devops.md)
+- [Data & Infrastructure](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/data-infrastructure.md)
+- [Privacy & Security](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/privacy-security.md)
+- [Productivity & Collaboration](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/productivity-collaboration.md)
+- [Documents & Files](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/documents-files.md)
+- [Indie Products & SaaS](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/indie-products-saas.md)
+- [Design & Media](https://github.com/Zer-0ne/open-tool-index/blob/main/docs/category/design-media.md)

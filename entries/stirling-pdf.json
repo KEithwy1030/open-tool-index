@@ -1,0 +1,22 @@
+{
+  "id": "stirling-pdf",
+  "name": "Stirling PDF",
+  "category": "Documents & Files",
+  "url": "https://github.com/Stirling-Tools/Stirling-PDF",
+  "source": "https://github.com/Stirling-Tools/Stirling-PDF",
+  "summary": "Work with PDF files using a self-hosted toolkit.",
+  "tags": [
+    "pdf",
+    "convert",
+    "documents"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

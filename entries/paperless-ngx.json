@@ -1,0 +1,22 @@
+{
+  "id": "paperless-ngx",
+  "name": "Paperless-ngx",
+  "category": "Documents & Files",
+  "url": "https://github.com/paperless-ngx/paperless-ngx",
+  "source": "https://github.com/paperless-ngx/paperless-ngx",
+  "summary": "Organize and search digitized documents.",
+  "tags": [
+    "document management",
+    "ocr",
+    "archive"
+  ],
+  "interfaces": [
+    "web",
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

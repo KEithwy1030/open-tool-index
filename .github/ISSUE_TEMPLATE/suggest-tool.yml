@@ -1,0 +1,34 @@
+name: Suggest a tool
+description: Propose a useful public product for maintainer review
+title: "Add: "
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Product name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Official HTTPS URL
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What it does, category, interfaces and official evidence
+      description: Include a factual summary and source. Do not include credentials or private contact details.
+    validations:
+      required: true
+  - type: dropdown
+    id: affiliation
+    attributes:
+      label: Affiliation
+      options:
+        - Owner or employee
+        - Contributor
+        - User
+        - Other
+    validations:
+      required: true

@@ -1,0 +1,21 @@
+{
+  "id": "playwright-mcp",
+  "name": "Playwright MCP",
+  "category": "MCP & Agent Tools",
+  "url": "https://github.com/microsoft/playwright-mcp",
+  "source": "https://github.com/microsoft/playwright-mcp",
+  "summary": "Give MCP clients browser automation through Playwright.",
+  "tags": [
+    "mcp",
+    "browser automation",
+    "testing"
+  ],
+  "interfaces": [
+    "mcp"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}

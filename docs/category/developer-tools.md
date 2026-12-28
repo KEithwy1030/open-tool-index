@@ -1,0 +1,6 @@
+# Developer Tools
+
+- [Bruno](https://github.com/usebruno/bruno) — Store and run API request collections in local files. Tags: api client, rest, git. Source: https://github.com/usebruno/bruno
+- [Hoppscotch](https://github.com/hoppscotch/hoppscotch) — Explore and test HTTP APIs from a web interface. Tags: api testing, rest, developer tools. Source: https://github.com/hoppscotch/hoppscotch
+- [mise](https://github.com/jdx/mise) — Manage language runtimes and developer task environments. Tags: version manager, runtimes, cli. Source: https://github.com/jdx/mise
+- [Zed](https://github.com/zed-industries/zed) — Edit code in a collaborative native editor. Tags: code editor, ide, rust. Source: https://github.com/zed-industries/zed

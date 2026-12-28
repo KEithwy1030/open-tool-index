@@ -1,0 +1,21 @@
+{
+  "id": "vaultwarden",
+  "name": "Vaultwarden",
+  "category": "Privacy & Security",
+  "url": "https://github.com/dani-garcia/vaultwarden",
+  "source": "https://github.com/dani-garcia/vaultwarden",
+  "summary": "Host a server compatible with Bitwarden clients.",
+  "tags": [
+    "password manager",
+    "vault",
+    "privacy"
+  ],
+  "interfaces": [
+    "self-hosted"
+  ],
+  "kind": "public-source",
+  "pricing": "check-provider",
+  "license": "check-repository",
+  "checked": "2026-12-28",
+  "verification": "public-nonarchived-repository"
+}
