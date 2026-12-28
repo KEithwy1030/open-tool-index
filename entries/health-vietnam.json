@@ -1,0 +1,24 @@
+{
+  "id": "health-vietnam",
+  "name": "Health Vietnam",
+  "category": "MCP & Agent Tools",
+  "url": "https://healthvietnam.com/en/ai-agent",
+  "source": "https://github.com/healthvietnam/healthvietnam.com",
+  "summary": "Zero-auth read-only Remote MCP server and browser-private clinical calculator, health quiz, and Vietnam facility directory suite.",
+  "tags": [
+    "mcp",
+    "health",
+    "clinical-calculators",
+    "vietnam"
+  ],
+  "interfaces": [
+    "mcp",
+    "web",
+    "api"
+  ],
+  "kind": "hosted-product",
+  "pricing": "check-provider",
+  "license": "not-assessed",
+  "checked": "2026-12-28",
+  "verification": "official-product-site"
+}
