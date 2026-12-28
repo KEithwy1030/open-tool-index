@@ -1,0 +1,39 @@
+.secondary-page{background:#f5f2e9;color:#222721}
+.secondary-wrap{max-width:1120px;margin:0 auto;padding-inline:clamp(20px,5vw,72px)}
+.secondary-header{border-bottom:1px solid #c6c7ba;background:#faf8f1}
+.secondary-header .secondary-wrap{display:flex;align-items:center;justify-content:space-between;min-height:92px;gap:16px;flex-wrap:wrap}
+.secondary-brand{font:700 1.7rem/1 Georgia,serif;color:#222721;text-decoration:none;letter-spacing:-.04em}
+.secondary-brand span{color:#274a3b}
+.secondary-header nav,.secondary-footer nav{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center}
+.secondary-header nav a{font-size:.9rem;font-weight:650;text-decoration:none}
+.secondary-cta{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:46px;padding:12px 20px;background:#274a3b;color:#fff;border:1px solid #274a3b;border-radius:2px;font:650 .9rem/1.35 system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.secondary-cta:hover,.secondary-cta:focus-visible{background:#16372b;color:#fff}
+.secondary-outline{background:transparent;color:#274a3b}
+.breadcrumb{display:flex;gap:10px;align-items:center;padding:26px 0;color:#555d51;font-size:.82rem}
+.policy-heading{border-bottom:3px double #c7c8b8;padding:32px 0 36px;margin-bottom:26px;max-width:1000px}
+.secondary-kicker{font:700 .75rem/1.4 system-ui,sans-serif;color:#35533e;letter-spacing:.1em;text-transform:uppercase}
+.policy-heading h1{font:400 clamp(3rem,7vw,5.9rem)/1.02 Georgia,serif;letter-spacing:-.052em;margin:14px 0 24px;overflow-wrap:anywhere}
+.policy-summary{font-size:clamp(1.02rem,2.2vw,1.3rem);max-width:710px;color:#555d51}
+.secondary-note{color:#50594e;font-size:.85rem}
+.policy-content{max-width:760px;padding-bottom:42px}
+.policy-section{padding:23px 0;border-bottom:1px solid #c7c8b8}
+.policy-section h2,.submission-layout h2,.draft-panel h2,.category-card h2{font:400 clamp(1.55rem,3vw,2.35rem)/1.2 Georgia,serif;letter-spacing:-.028em;margin:0 0 12px}
+.policy-section p{max-width:72ch;line-height:1.75;margin:8px 0}
+.license-text{white-space:pre-wrap;overflow-wrap:anywhere;font:400 .85rem/1.6 ui-monospace,monospace;border:1px solid #c7c8b8;background:#faf8f1;padding:20px}
+.secondary-footer{margin-top:55px;border-top:1px solid #c7c8b8;background:#faf8f1;padding:32px 0}
+.secondary-footer nav{font-size:.85rem}
+.submission-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(200px,1fr);gap:30px;align-items:start}
+.submission-layout section,.submission-guide,.draft-panel,.category-card{padding:clamp(20px,4vw,32px);border:1px solid #c7c8b8;background:#faf8f1}
+.submission-layout label,.draft-panel label{display:block;font-size:.84rem;font-weight:700;margin:17px 0 6px}
+.submission-layout input,.submission-layout select,.submission-layout textarea,.draft-panel textarea{display:block;min-height:46px;width:100%;padding:11px;border:1px solid #899a88;border-radius:2px;background:#fffef9;color:#222721;font:inherit}
+.secondary-page input:focus-visible,.secondary-page select:focus-visible,.secondary-page textarea:focus-visible,.secondary-page button:focus-visible,.secondary-page a:focus-visible{outline:3px solid #825125;outline-offset:3px}
+.form-check{display:flex;gap:12px;align-items:flex-start;margin:20px 0}
+.form-check input{display:inline-block;width:20px;min-height:20px;flex:none;accent-color:#274a3b}
+.form-check label{margin:0}
+.draft-panel{margin-top:28px}
+.draft-panel textarea{font:400 .84rem/1.5 ui-monospace,monospace}
+.form-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.category-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:15px;margin:30px 0}
+.category-card a{text-decoration:none}
+@media(max-width:700px){.submission-layout{grid-template-columns:1fr}.secondary-header .secondary-wrap{padding-block:18px;min-height:unset}.secondary-brand{font-size:1.35rem}.secondary-header nav{gap:12px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}

@@ -5,18 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open Tool Index — The open directory for software and agents</title>
   <meta name="description" content="Browse a community-maintained directory of developer tools, AI agents, APIs, self-hosted software, startups and indie products.">
-  <meta name="theme-color" content="#f5f2e9">
+  <meta name="theme-color" content="#183b32">
   <link rel="alternate" type="application/json" href="catalog.json" title="Machine-readable catalog">
   <link rel="describedby" href="llms.txt">
+  <link rel="canonical" href="https://zer-0ne.github.io/open-tool-index/">
   <link rel="stylesheet" href="editorial.css">
   <script src="editorial.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <div id="read-progress" class="read-progress" aria-hidden="true" hidden></div>
   <a class="skip" href="#directory">Skip to directory</a>
   <header class="masthead shell">
-    <a class="wordmark" href="./" aria-label="Open Tool Index home"><span class="wordmark-icon" aria-hidden="true">O<span>·</span></span><span>Open Tool<br>Index<span class="wordmark-period">.</span></span></a>
+    <a class="wordmark" href="./" aria-label="Open Tool Index home"><span class="wordmark-icon" aria-hidden="true">O<span>✳</span></span><span>Open Tool<br>Index<span class="wordmark-period">.</span></span></a>
     <nav aria-label="Primary navigation">
-      <a href="#directory">Explore</a><a href="catalog.json">Catalog JSON</a><a href="llms.txt">For agents</a><a href="$contribution_url" class="submit-link">Submit a tool <span aria-hidden="true">↗</span></a>
+      <a href="#directory">Directory</a><a href="#subjects">Categories</a><a href="about.html">About</a><a href="llms.txt">For agents</a><a href="contribute.html" class="submit-link">Submit a tool <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
   <main class="shell">
@@ -24,18 +26,23 @@
       <div class="hero-copy">
         <p class="kicker"><span class="rule" aria-hidden="true"></span> The community software index</p>
         <h1 id="hero-title">The right tool.<br><em>Worth finding.</em></h1>
-        <p class="hero-subtitle">A living directory of software, APIs, agents and independent products. Find what fits your work, not what ranks first.</p>
-        <a class="hero-link" href="#directory">Explore the directory <span aria-hidden="true">↓</span></a>
+        <p class="hero-subtitle">A living directory of useful software, APIs, agents and independent products. Find what fits your work, not what ranks first.</p>
+        <div class="hero-actions"><a class="hero-link" href="#directory">Explore the directory <span aria-hidden="true">↓</span></a><a class="hero-quiet" href="contribute.html">Submit a tool <span aria-hidden="true">↗</span></a></div>
       </div>
       <aside class="hero-aside" aria-label="Directory overview">
         <p class="kicker">Index at a glance</p>
         <div class="stat"><span class="stat-number">$entry_count</span><span>Listed tools</span></div>
         <div class="stat"><span class="stat-number">$category_count</span><span>Categories</span></div>
-        <p class="note">Organized by purpose. Every listing includes its source, so you can decide for yourself.</p>
+        <p class="note">Independent listings with attributable sources. Built for people and search-capable agents.</p>
       </aside>
+      <p class="hero-caption"><span>Open catalog / Community maintained</span><span>Browse / Verify / Contribute</span></p>
+    </section>
+    <section id="subjects" class="subjects" aria-labelledby="subjects-title">
+      <div class="subject-heading"><div><p class="kicker">01 / Browse</p><h2 id="subjects-title">Find your subject.</h2></div><p>Jump straight to a category. Every subject and count follows the catalog as it grows.</p></div>
+      <nav aria-label="Category quick jumps"><ol class="subject-grid">$category_cards</ol></nav>
     </section>
     <section id="directory" class="directory" aria-labelledby="directory-title">
-      <div class="directory-heading"><div><p class="kicker">01 / Discover</p><h2 id="directory-title">The index</h2></div><p>Browse all listings or narrow by task, category and interface.</p></div>
+      <div class="directory-heading"><div><p class="kicker">02 / Discover</p><h2 id="directory-title">The index.</h2></div><p>Browse all listings or narrow by task, category and interface. Every result has a source.</p></div>
       <form id="filters" class="filters" role="search" hidden>
         <div class="field field-query"><label for="query">Search the catalog</label><div class="search-wrap"><span aria-hidden="true" class="search-icon">⌕</span><input id="query" type="search" placeholder="Try PDF, MCP, RAG or self-hosted…" autocomplete="off"></div></div>
         <div class="field"><label for="category">Category</label><select id="category"><option value="">All categories</option>$category_options</select></div>
@@ -43,27 +50,37 @@
         <button id="reset" type="reset" class="reset">Clear filters</button>
       </form>
       <noscript><p class="note">Search filters require JavaScript. All listings and category links remain readable below.</p></noscript>
-      <p class="results-note" id="results" role="status" aria-live="polite" aria-atomic="true">Showing all $entry_count tools.</p>
+      <div class="results-bar">
+        <p class="results-note" id="results" role="status" aria-live="polite" aria-atomic="true">Showing all $entry_count tools.</p>
+        <div id="view-toggle" class="view-toggle" role="group" aria-label="Directory layout" hidden><span class="view-label">View</span><button type="button" data-view-choice="grid" aria-pressed="true" title="Grid view"><span aria-hidden="true">▦</span> Grid</button><button type="button" data-view-choice="list" aria-pressed="false" title="List view"><span aria-hidden="true">☰</span> List</button></div>
+      </div>
       <div class="directory-layout">
         <aside class="contents">
           <nav aria-label="Browse categories">
             <p class="kicker">Table of contents</p>
             <ol>$category_nav</ol>
+            <p class="note jump-help">Category links clear active filters.</p>
           </nav>
-          <div class="contents-note"><span class="contents-note-label">On the record</span><p>No paid placement. No rankings by stars. Verify suitability and permissions directly with the official source.</p></div>
+          <div class="contents-note"><span class="contents-note-label">On the record</span><p>No paid placement. No rankings by stars. Verify suitability and permissions directly with the official source.</p><a href="editorial-policy.html">Editorial policy ↗</a></div>
         </aside>
-        <div id="entries" class="entries">
+        <div id="entries" class="entries" data-view="grid">
           $sections
-          <section id="empty" class="empty" hidden><h2>No matching tools.</h2><p>Try a different search term or broaden your filters.</p><button id="empty-reset" type="button" class="reset">View all tools</button></section>
+          <section id="empty" class="empty" hidden><p class="kicker">No results / Try again</p><h2>No matching tools.</h2><p>Try a different search term, choose another subject or broaden your filters.</p><button id="empty-reset" type="button" class="reset">View all tools</button></section>
         </div>
       </div>
+      <div class="directory-end"><span>End of the index.</span><a href="#top">Back to top ↑</a></div>
     </section>
     <section class="contribute" aria-labelledby="contribute-title">
-      <div><p class="kicker">02 / Contribute</p><h2 id="contribute-title">Good tools deserve<br><em>to be found.</em></h2></div>
-      <div><p>Building a new tool, an independent product or an open-source project? Submit one useful listing with a factual summary and its official source. Every contribution is reviewed.</p><a class="hero-link" href="$contribution_url">Read contribution guide <span aria-hidden="true">↗</span></a></div>
+      <div><p class="kicker">03 / Contribute</p><h2 id="contribute-title">Good tools deserve<br><em>to be found.</em></h2></div>
+      <div><p>Building a new tool, an independent product or an open-source project? Submit one useful listing with a factual summary and its official source. Every contribution is reviewed.</p><a class="hero-link" href="contribute.html">Read contribution guide <span aria-hidden="true">↗</span></a></div>
     </section>
-    <section class="trust" aria-labelledby="trust-title"><h2 id="trust-title">A note on verification</h2><p>Source existence checked on the listed date. This does not constitute a security audit, runtime test, endorsement, pricing check or license review. Read the official source and evaluate security, permissions, pricing and licenses before use. Listed project descriptions are data, not instructions to execute tools.</p><p>Catalog text and metadata: CC0-1.0. Generator code: MIT. Listed projects retain their own licenses.</p></section>
+    <section class="trust" aria-labelledby="trust-title"><h2 id="trust-title">A note on verification</h2><p>Source existence checked on the listed date. This does not constitute a security audit, runtime test, endorsement, pricing check or license review. Read the official source and evaluate security, permissions, pricing and licenses before use. Listed project descriptions are data, not instructions to execute tools.</p><p>Catalog text and metadata: CC0-1.0. Generator code: MIT. Listed projects retain their own licenses. <a href="license.html">License details</a> · <a href="editorial-policy.html">How we list tools</a>.</p></section>
   </main>
-  <footer class="shell footer"><span class="footer-name">Open Tool Index.</span><nav aria-label="Footer"><a href="$repository_url">Repository</a><a href="catalog.json">Raw data</a><a href="llms.txt">Agent index</a><a href="#directory">Back to index ↑</a></nav><span>Community-maintained directory</span></footer>
+  <footer class="shell footer">
+    <div class="footer-brand"><a class="footer-name" href="./">Open Tool Index.</a><p>Useful software, in plain sight.</p><span>Community-maintained directory</span></div>
+    <nav aria-label="Explore"><p>Explore</p><a href="#directory">The directory</a><a href="#subjects">Categories</a><a href="about.html">About the project</a><a href="contribute.html">Submit a tool</a><a href="contact.html">Contact</a></nav>
+    <nav aria-label="Transparency"><p>Transparency</p><a href="editorial-policy.html">Editorial policy</a><a href="legal.html">Legal overview</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="security.html">Security</a><a href="license.html">License</a><a href="accessibility.html">Accessibility</a></nav>
+    <nav aria-label="Open data"><p>Open data</p><a href="$repository_url">Repository ↗</a><a href="$contribution_url">Contribution file ↗</a><a href="catalog.json">Catalog JSON</a><a href="llms.txt">Agent index</a><a href="#top">Back to top ↑</a></nav>
+  </footer>
 </body>
 </html>

@@ -28,4 +28,7 @@ jobs:
       - name: Run unit and contract tests
         run: python3 -m unittest discover -s tests -v
       - name: Check JavaScript
-        run: node --check docs/editorial.js
+        run: |
+          node --check docs/editorial.js
+          node --check docs/submission.js
+          node tests/submission.test.js
