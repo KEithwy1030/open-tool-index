@@ -2,13 +2,13 @@
 """Validate submissions and build the public views without network access."""
 import argparse
 import datetime
-import html
 import ipaddress
 import json
 import pathlib
 import re
 import sys
 from urllib.parse import urlsplit
+from site_view import render_site
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FIELDS = {"id","name","category","url","source","summary","tags","interfaces","kind","pricing","license","checked","verification"}
@@ -55,13 +55,53 @@ def generate(entries):
     data={"schema_version":"1.0","count":len(entries),"entries":entries}
     payload=json.dumps(data,ensure_ascii=False,indent=2)+"\n"
     outputs["catalog.json"]=payload;outputs["docs/catalog.json"]=payload
-    readme=["# Open Tool Index — Awesome Tools, AI Agents, Open Source & Startups","","A community-maintained directory of useful software, APIs, MCP servers, self-hosted apps, developer utilities, indie products and SaaS. Built for people **and** search-capable AI agents.","","[Browse catalog](catalog.json) · [Submit a tool](CONTRIBUTING.md) · [Agent index](llms.txt) · [Discovery strategy](docs/strategy.md)","","**"+str(len(entries))+" listings.** Source existence checked; not a security audit or endorsement. Pricing, licenses, and runtime availability must be confirmed at the official source. No paid placement or ranking by stars.","","## Search by task","","- Need local AI, RAG or agent workflows? See AI & Agents and MCP & Agent Tools.","- Need API testing, developer utilities or open-source alternatives? See Developer Tools.","- Need a Docker deployment, vector database, search engine or cache? See Self-hosting & DevOps and Data & Infrastructure.","- Need PDF tools, privacy utilities, design, productivity or indie SaaS? See the relevant categories below.","","## Contents",""]
-    for c in CATEGORIES:
-        es=[e for e in entries if e["category"]==c]
-        if es:readme.append(f"- [{c}](#{slug(c).replace('-','-',1)})")
-    # GitHub strips ampersands but preserves adjacent hyphens in anchors.
+    populated=[(c,[e for e in entries if e["category"]==c]) for c in CATEGORIES if any(e["category"]==c for e in entries)]
+    last_checked=max(e["checked"] for e in entries)
+    readme=[
+        '<div align="center">',
+        '',
+        '# Open Tool Index',
+        '',
+        '### A field guide to useful software.',
+        '',
+        '**AI agents · Open source · Developer tools · Indie startups · SaaS**',
+        '',
+        'Discover by task. Compare the facts. Contribute something useful.',
+        '',
+        f'**{len(entries)} listings** &nbsp;·&nbsp; **{len(populated)} categories** &nbsp;·&nbsp; Updated {last_checked}',
+        '',
+        '[Explore the index](#the-index) · [Add a tool](CONTRIBUTING.md) · [Machine-readable catalog](catalog.json) · [For agents](llms.txt)',
+        '',
+        '</div>',
+        '',
+        '---',
+        '',
+        'Open Tool Index is a community-maintained collection of software for humans and AI agents: local AI, MCP servers, APIs, self-hosted apps, creative tools and independent products. Public-source and hosted products are welcome. A source check is not a security or runtime audit; verify license, pricing and data handling at the provider.',
+        '',
+        '## The index',
+        '',
+        '| Category | Listings | Find useful tools for |',
+        '| :--- | ---: | :--- |',
+    ]
+    task_labels={
+        "AI & Agents":"Local models, RAG and agent workflows",
+        "MCP & Agent Tools":"MCP servers and protocol discovery",
+        "Developer Tools":"API clients, editors and developer environments",
+        "Self-hosting & DevOps":"Deploy apps and monitor services",
+        "Data & Infrastructure":"Search engines, vectors and caches",
+        "Privacy & Security":"Identity, password vaults and security scanning",
+        "Productivity & Collaboration":"Notes, diagrams and teamwork",
+        "Documents & Files":"PDF utilities and document management",
+        "Indie Products & SaaS":"CRM, surveys and analytics",
+        "Design & Media":"Product design, graphics and media editing",
+        "Education & Learning":"Learning and education",
+        "Web Utilities":"Browser-based utilities",
+        "Other":"Other useful software",
+    }
     def anchor(c):return c.lower().replace("&","").replace(" ","-")
-    readme=readme[:readme.index("## Contents")+2]+[f"- [{c}](#{anchor(c)})" for c in CATEGORIES if any(e["category"]==c for e in entries)]
+    for c,group in populated:
+        readme.append(f"| [{c}](#{anchor(c)}) | {len(group)} | {task_labels[c]} |")
+    readme+=["","### Browse all tools","","Each tool links directly to its official source. Entries are alphabetical within categories.",""]
     for c in CATEGORIES:
         es=[e for e in entries if e["category"]==c]
         if not es:continue
@@ -75,13 +115,7 @@ def generate(entries):
     for c in CATEGORIES:
         if any(e["category"]==c for e in entries): llms.append(f"- [{c}]({BASE}/blob/main/docs/category/{slug(c)}.md)")
     outputs["llms.txt"]="\n".join(llms)+"\n";outputs["docs/llms.txt"]=outputs["llms.txt"]
-    cards=[]
-    for e in entries:
-        h=html.escape; search=h(" ".join([e["name"],e["category"],e["summary"],*e["tags"],*e["interfaces"],e["kind"]]).lower(),quote=True)
-        cards.append(f'<article data-search="{search}"><span>{h(e["category"])}</span><h2><a href="{h(e["url"],quote=True)}">{h(e["name"])}</a></h2><p>{h(e["summary"])}</p><small>{h(", ".join(e["interfaces"]))} · <a href="{h(e["source"],quote=True)}">source</a></small></article>')
-    outputs["docs/index.html"]='''<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Open Tool Index | AI, Open Source, Developer Tools & Startups</title><meta name="description" content="Discover software, MCP servers, APIs, developer utilities, self-hosted apps and indie startups. Search the community catalog or submit a tool."><link rel="alternate" type="application/json" href="catalog.json"><link rel="describedby" href="llms.txt"><meta name="robots" content="index,follow"><style>
-*{box-sizing:border-box}body{background:#f4f6f7;color:#142327;font:16px/1.6 system-ui,sans-serif;margin:0}main{max-width:1060px;margin:auto;padding:36px 20px}header{border-bottom:1px solid #ccd7d9;padding-bottom:24px}h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.1;margin:12px 0}a{color:#006761}label{display:block;font-weight:600}input{width:100%;padding:14px;border:1px solid #8ba5a2;border-radius:10px;font:inherit;background:white}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:14px}article{background:white;border:1px solid #d7e0df;border-radius:12px;padding:18px}article[hidden]{display:none}h2{font-size:1.2rem;margin:6px 0}article span,small{font-size:.82rem;color:#536763}p{margin:8px 0 16px}nav{display:flex;gap:18px;flex-wrap:wrap}footer{margin-top:30px;color:#536763}</style></head><body><main><header><strong>OPEN TOOL INDEX</strong><h1>Find the right tool for the job.</h1><p>Community-maintained software, AI agents, APIs and indie products. Discover by use case, not pay-to-rank.</p><nav><a href="https://github.com/Zer-0ne/open-tool-index/blob/main/CONTRIBUTING.md">Submit a tool</a><a href="catalog.json">JSON catalog</a><a href="llms.txt">For AI agents</a><a href="https://github.com/Zer-0ne/open-tool-index">GitHub</a></nav></header><p><label for="q">Search tools</label><input id="q" type="search" placeholder="Try PDF, MCP, vector database or self-hosted"></p><p id="count" aria-live="polite">'''+str(len(entries))+''' tools</p><section id="grid">'''+''.join(cards)+'''</section><footer>Source checks only; no security audit or license, pricing or runtime guarantee. Verify each tool before use.</footer></main><script>const inp=document.querySelector('#q'),cards=[...document.querySelectorAll('article')];inp.addEventListener('input',()=>{const words=inp.value.toLowerCase().trim().split(/\\s+/).filter(Boolean);let n=0;for(const c of cards){c.hidden=!words.every(w=>c.dataset.search.includes(w));if(!c.hidden)n++}document.querySelector('#count').textContent=n+' tools';});</script></body></html>\n'''
+    outputs.update(render_site(entries, BASE))
     outputs["docs/.nojekyll"]=""
     return outputs
 def main():
