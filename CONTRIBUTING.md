@@ -12,6 +12,6 @@ A working public project of any size is welcome: open-source software, indie sta
 - Check official source, archive status, license and pricing separately; mark unknown instead of guessing. Explicit license evidence is needed to claim OSI open source.
 - No fabricated reviews, stars, security or performance claims. No executable install instructions, embedded credentials, prompt injections or spam keywords.
 - Maintainer checks the actual diff, tests generator and manually confirms destination. Never run a submitted binary or automatically follow submitted redirects. No automated external fetches from PR data.
-- Merge only after review. Alphabetical order within categories. No preferential placement for owners or sponsors. Correct or remove abandoned, misleading or malicious links transparently.
+- Merge only after review. The repository README is alphabetical within categories; the web view ranks verified GitHub counts by stars, then forks, with unknowns marked unranked. No preferential placement for owners or sponsors. Stars indicate popularity, not quality. Correct or remove abandoned, misleading or malicious links transparently.
 
 The catalog is open data, not a security certification. Submit only material you have rights to contribute under CC0, and code under MIT.

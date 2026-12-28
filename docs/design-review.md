@@ -20,3 +20,6 @@ Visitors can browse immediately and prepare a suggestion through a local-only fo
 
 ## QA gates
 Check every generated link, all existing listings, all category routes, all legal routes, dynamic listing additions, zero duplicate anchors, invalid input, and deterministic output. Test search/filter/reset, view toggle, submission draft/COPY flow, keyboard navigation, motion preference, and real responsive rendering before public release. Record test limitations rather than claiming unexecuted checks passed.
+
+## Next.js directory revision
+The owner requested compact top-three category previews by observed GitHub stars with fork/name tie-breaks, dedicated static category and detail routes, pagination and a public README preview. User-facing ranking is popularity only; unknown counts are unranked. See [web architecture](web-app.md).

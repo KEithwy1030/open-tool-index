@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-28T07:58:18Z",
+  "records": {
+    "affine": {
+      "repo": "toeverything/AFFiNE",
+      "stars": 83391,
+      "forks": 6036,
+      "default_branch": "canary",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "appflowy": {
+      "repo": "AppFlowy-IO/AppFlowy",
+      "stars": 81009,
+      "forks": 6547,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "authentik": {
+      "repo": "goauthentik/authentik",
+      "stars": 26800,
+      "forks": 2214,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "bruno": {
+      "repo": "usebruno/bruno",
+      "stars": 49047,
+      "forks": 3304,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "coolify": {
+      "repo": "coollabsio/coolify",
+      "stars": 68778,
+      "forks": 6353,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "dokploy": {
+      "repo": "Dokploy/dokploy",
+      "stars": 39244,
+      "forks": 3299,
+      "default_branch": "canary",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "excalidraw": {
+      "repo": "excalidraw/excalidraw",
+      "stars": 138222,
+      "forks": 16779,
+      "default_branch": "master",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "formbricks": {
+      "repo": "formbricks/formbricks",
+      "stars": 13458,
+      "forks": 2688,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "github-mcp-server": {
+      "repo": "github/github-mcp-server",
+      "stars": 35604,
+      "forks": 5654,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "hoppscotch": {
+      "repo": "hoppscotch/hoppscotch",
+      "stars": 81232,
+      "forks": 6350,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "langgraph": {
+      "repo": "langchain-ai/langgraph",
+      "stars": 46895,
+      "forks": 8191,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "llamaindex": {
+      "repo": "run-llama/llama_index",
+      "stars": 53415,
+      "forks": 8956,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "losslesscut": {
+      "repo": "mifi/lossless-cut",
+      "stars": 47703,
+      "forks": 2500,
+      "default_branch": "master",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "mcp-registry": {
+      "repo": "modelcontextprotocol/registry",
+      "stars": 7609,
+      "forks": 1091,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "meilisearch": {
+      "repo": "meilisearch/meilisearch",
+      "stars": 60350,
+      "forks": 2827,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "mise": {
+      "repo": "jdx/mise",
+      "stars": 37503,
+      "forks": 1587,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "ollama": {
+      "repo": "ollama/ollama",
+      "stars": 191669,
+      "forks": 19948,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "paperless-ngx": {
+      "repo": "paperless-ngx/paperless-ngx",
+      "stars": 49975,
+      "forks": 3620,
+      "default_branch": "dev",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "penpot": {
+      "repo": "penpot/penpot",
+      "stars": 63852,
+      "forks": 4610,
+      "default_branch": "develop",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "plausible-community-edition": {
+      "repo": "plausible/analytics",
+      "stars": 30249,
+      "forks": 1991,
+      "default_branch": "master",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "playwright-mcp": {
+      "repo": "microsoft/playwright-mcp",
+      "stars": 41566,
+      "forks": 3694,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "qdrant": {
+      "repo": "qdrant/qdrant",
+      "stars": 36207,
+      "forks": 2979,
+      "default_branch": "master",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "stirling-pdf": {
+      "repo": "Stirling-Tools/Stirling-PDF",
+      "stars": 100074,
+      "forks": 8919,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "trivy": {
+      "repo": "aquasecurity/trivy",
+      "stars": 41449,
+      "forks": 1141,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "twenty": {
+      "repo": "twentyhq/twenty",
+      "stars": 62852,
+      "forks": 10598,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "uptime-kuma": {
+      "repo": "louislam/uptime-kuma",
+      "stars": 96003,
+      "forks": 9007,
+      "default_branch": "master",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "valkey": {
+      "repo": "valkey-io/valkey",
+      "stars": 28180,
+      "forks": 1632,
+      "default_branch": "unstable",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "vaultwarden": {
+      "repo": "dani-garcia/vaultwarden",
+      "stars": 73424,
+      "forks": 3704,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    },
+    "zed": {
+      "repo": "zed-industries/zed",
+      "stars": 97731,
+      "forks": 12266,
+      "default_branch": "main",
+      "checked_at": "2026-12-28T07:58:18Z",
+      "status": "ok"
+    }
+  }
+}

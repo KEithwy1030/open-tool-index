@@ -1,0 +1,52 @@
+import {test,expect} from '@playwright/test';
+import {readFileSync} from 'node:fs';
+const catalog=JSON.parse(readFileSync(new URL('../data/catalog.json',import.meta.url),'utf8')) as {count:number;entries:{category:string}[]};
+const base='/open-tool-index/';
+test('desktop home caps category previews and routes to complete catalog',async({page})=>{
+ await page.goto(base);
+ await expect(page.getByRole('heading',{name:'The right tool. Worth finding.'})).toBeVisible();
+ const sections=page.locator('.category-section');
+ await expect(sections).toHaveCount(new Set(catalog.entries.map(e=>e.category)).size);
+ for(const category of await sections.all())expect(await category.locator('.tool-card').count()).toBeLessThanOrEqual(3);
+ await page.screenshot({path:'test-results/editorial-desktop.png'});
+ await page.goto(base+'search/');
+ await expect(page.getByText(`Showing 1–${Math.min(10,catalog.count)} of ${catalog.count}`)).toBeVisible();
+ await page.getByRole('button',{name:'Next →'}).click();
+ await expect(page.getByText(`Showing 11–${Math.min(20,catalog.count)} of ${catalog.count}`)).toBeVisible();
+ await page.getByLabel('Per page').selectOption('20');
+ await expect(page.getByText(`Showing 1–${Math.min(20,catalog.count)} of ${catalog.count}`)).toBeVisible();
+ await page.getByLabel('Search listings').fill('ollama');
+ await expect(page.getByText('Showing 1–1 of 1')).toBeVisible();
+ await expect(page.getByRole('heading',{name:'Ollama'})).toBeVisible();
+});
+test('tool details render bounded README safely and fail gracefully',async({page})=>{
+ const markdown='# Demo repository\n\nRead **this**.\n\n![tracking image](https://example.com/pixel.png)\n\n[bad](javascript:alert(1))\n\n<script>alert(1)</script>';
+ let requests=0;
+ await page.route('https://api.github.com/repos/ollama/ollama/readme',route=>{
+   requests++;
+   return route.fulfill({status:200,contentType:'application/json',body:JSON.stringify({type:'file',encoding:'base64',size:Buffer.byteLength(markdown),content:Buffer.from(markdown).toString('base64'),path:'README.md',html_url:'https://github.com/ollama/ollama/blob/main/README.md'})});
+ });
+ await page.goto(base+'tool/ollama/');
+ await expect(page.getByRole('heading',{name:'Demo repository'})).toBeVisible();
+ await expect(page.getByText('Image omitted:',{exact:false})).toBeVisible();
+ expect(await page.locator('img[src*="example.com"]').count()).toBe(0);
+ expect(await page.locator('a[href^="javascript:"]').count()).toBe(0);
+ expect(requests).toBe(1);
+ await page.unroute('https://api.github.com/repos/ollama/ollama/readme');
+ await page.route('https://api.github.com/repos/ollama/ollama/readme',route=>route.fulfill({status:429,contentType:'application/json',body:'{}'}));
+ await page.reload();
+ await expect(page.getByRole('button',{name:'Retry README'})).toBeVisible();
+ await expect(page.getByRole('link',{name:'Open official GitHub source',exact:false})).toBeVisible();
+});
+test('mobile layout keeps categories, actions, and legal pages accessible',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ await page.goto(base);
+ await expect(page.getByRole('link',{name:'Explore the directory',exact:false})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
+ await page.screenshot({path:'test-results/editorial-mobile.png'});
+ await page.goto(base+'category/ai-agents/');
+ await expect(page.getByRole('heading',{name:'AI & Agents',exact:true})).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1)).toBeTruthy();
+ await page.goto(base+'privacy.html');
+ await expect(page.getByRole('heading',{name:'Privacy & cookies',exact:true})).toBeVisible();
+});
