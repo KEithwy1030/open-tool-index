@@ -1,0 +1,23 @@
+{
+  "id": "whatnot-fee-calculator",
+  "name": "Whatnot Fee Calculator",
+  "category": "Web Utilities",
+  "url": "https://whatnot-fee-calculator-fawn.vercel.app/",
+  "source": "https://github.com/KEithwy1030/whatnot-fee-calculator",
+  "summary": "Free calculator for US Whatnot sellers: commission by category and four-week sales tier, payment processing, payout and break-even price.",
+  "tags": [
+    "whatnot",
+    "seller-fees",
+    "calculator",
+    "ecommerce",
+    "live-selling"
+  ],
+  "interfaces": [
+    "web"
+  ],
+  "kind": "public-source",
+  "pricing": "Free",
+  "license": "check-repository",
+  "checked": "2026-12-31",
+  "verification": "public-nonarchived-repository"
+}
