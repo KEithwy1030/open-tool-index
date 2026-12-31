@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "count": 67,
+  "count": 69,
   "entries": [
     {
       "id": "langgraph",
@@ -1469,6 +1469,51 @@
       "license": "not-assessed",
       "checked": "2026-12-30",
       "verification": "official-product-site"
+    },
+    {
+      "id": "hyrox-training-plan-generator",
+      "name": "HYROX Training Plan Generator",
+      "category": "Web Utilities",
+      "url": "https://hyrox-training-plan-sepia.vercel.app/",
+      "source": "https://hyrox-training-plan-sepia.vercel.app/",
+      "summary": "Build a free 4, 8 or 12 week HYROX training plan by level and training days, with station order, division loads and a finish-time estimate.",
+      "tags": [
+        "hyrox",
+        "fitness",
+        "training-plan",
+        "calculator"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "hosted-product",
+      "pricing": "Free, no sign-up",
+      "license": "not-assessed",
+      "checked": "2026-12-31",
+      "verification": "official-product-site"
+    },
+    {
+      "id": "whatnot-fee-calculator",
+      "name": "Whatnot Fee Calculator",
+      "category": "Web Utilities",
+      "url": "https://whatnot-fee-calculator-fawn.vercel.app/",
+      "source": "https://github.com/KEithwy1030/whatnot-fee-calculator",
+      "summary": "Free calculator for US Whatnot sellers: commission by category and four-week sales tier, payment processing, payout and break-even price.",
+      "tags": [
+        "whatnot",
+        "seller-fees",
+        "calculator",
+        "ecommerce",
+        "live-selling"
+      ],
+      "interfaces": [
+        "web"
+      ],
+      "kind": "public-source",
+      "pricing": "Free",
+      "license": "check-repository",
+      "checked": "2026-12-31",
+      "verification": "public-nonarchived-repository"
     },
     {
       "id": "xpilot",
